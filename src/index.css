@@ -1,0 +1,6 @@
+/* leaflet */
+.leaflet-container {
+  width: 100%;
+  height: 400px; /* يمكن تغييره حسب الحاجة */
+  border-radius: 12px;
+}

@@ -1,0 +1,88 @@
+.location-container {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* الأزرار  فوق الخريطة */
+.location-buttons-bottom {
+  position: fixed;
+  bottom: 10px;
+  left: 0;
+  width: 100%;
+  display: flex; /*uvq*/
+  justify-content: space-around;
+  gap: 10px;
+  padding: 0 10px;
+  z-index: 3000;
+}
+
+/* تصميم الأزرار */
+.create-trip-btn,
+.join-trip-btn {
+  flex: 1;
+  padding: 12px 0;
+  border-radius: 12px;
+  border: none;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  background-color: #d3f4f0 !important; /* استخدم !important لتأكيد اللون */
+  color: rgb(21, 6, 6);
+  box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+  transition: transform 0.2s;
+}
+
+.create-trip-btn:hover,
+.join-trip-btn:hover {
+  transform: scale(1.05);
+}
+
+/* نافذة اختيار الركاب */
+.passenger-selector {
+  position: fixed;
+  bottom: 80px; /* فوق الأزرار */
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 4000;
+  background-color: white;
+  padding: 15px 20px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+
+/* responsive adjustments */
+@media (max-width: 480px) {
+  .create-trip-btn,
+  .join-trip-btn { font-size: 14px; padding: 10px 0; min-width: 60px; }
+  .passenger-selector { bottom: 100px; padding: 10px 15px; gap: 10px; }
+}
+
+@media (max-width: 360px) {
+  .create-trip-btn,
+  .join-trip-btn { font-size: 12px; padding: 8px 0; }
+  .passenger-selector { bottom: 80px; padding: 8px 12px; }
+}
+
+/* زر الرجوع والتالي أعلى الخريطة */
+.nav-button {
+  position: absolute;
+  top: 20px;
+  z-index: 10000;
+  background-color: white;
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  font-size: 24px;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+
+.nav-button.left { left: 20px; }
+.nav-button.right { right: 20px; }
+    

@@ -1,0 +1,19 @@
+.splash-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background-color: #fcfcfc;
+}
+
+.splash-logo {
+  width: 150px;
+  height: 150px;
+
+  /*بدي يناسب كل الشاشات*/
+}@media (max-width: 380px) {
+  .splash-logo {
+    width: 120px;
+    height: 120px;
+  }
+}

@@ -1,0 +1,86 @@
+.welcome2-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  position: relative;
+  background-color: #fff;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.back-button {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background-color: rgba(255, 255, 255, 0.7); /* شفاف */
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  font-size: 24px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.45);
+  transition: background-color 0.2s;
+}
+
+.back-button:hover {
+  background-color: rgba(255, 255, 255, 0.9);
+}
+
+@media (max-width: 480px) {
+  .back-button {
+    width: 35px;
+    height: 35px;
+    font-size: 20px;
+    top: 15px;
+    left: 15px;
+  }
+}
+
+.welcome2-logo {
+  width: 180px; /* حجم الشعار */
+  margin-bottom: 30px;
+}
+
+.welcome2-text {
+  font-size: 26px;
+  color: #27ae60; /* نفس لون الزر والشعار */
+  margin-bottom: 30px;
+}
+
+.welcome2-btn {
+  padding: 14px 60px;
+  background-color: #27ae60;
+  color: #fff;
+  font-size: 18px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.welcome2-btn:hover {
+  transform: scale(1.05);
+}
+
+/* متجاوب */
+@media (max-width: 768px) {
+  .welcome2-logo {
+    width: 140px;
+  }
+
+  .welcome2-text {
+    font-size: 22px;
+  }
+
+  .welcome2-btn {
+    padding: 12px 50px;
+    font-size: 16px;
+  }
+}

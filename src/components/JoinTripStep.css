@@ -1,0 +1,58 @@
+.location-container {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  background: #f8f8f8;
+}
+
+/* الخريطة نصف الصفحة */
+.map-container {
+  height: 55vh;
+  width: 100%;
+  border-bottom-left-radius: 25px;
+  border-bottom-right-radius: 25px;
+  overflow: hidden;
+}
+
+/* زر الرجوع */
+.back-button {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background: white;
+  border: none;
+  font-size: 30px;
+  padding: 4px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  z-index: 999;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+}
+
+/* الزر السفلي */
+.bottom-button {
+  position: fixed;
+  bottom: 20px;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  z-index: 9999;
+}
+
+.main-btn {
+  background: #1ba861;
+  color: white;
+  padding: 15px 0;
+  width: 90%;
+  border-radius: 14px;
+  font-size: 18px;
+  border: none;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.main-btn:active {
+  transform: scale(0.95);
+}

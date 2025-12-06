@@ -1,0 +1,85 @@
+.dest-container {
+  max-width: 420px;
+  margin: auto;
+  padding: 20px;
+  text-align: center;
+}
+
+/* زر الرجوع */
+.back-btn {
+  background: #eee;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 50%;
+  font-size: 20px;
+  cursor: pointer; /* */
+  margin-bottom: 15px;
+}
+
+/* عنوان */
+.dest-title {
+  font-size: 22px;
+  margin-bottom: 20px;
+  color: #1e7744;
+}
+
+/* البوكس الأبيض */
+.dest-box {
+  background: white;
+  padding: 18px;
+  border-radius: 15px;
+  border: 2px solid #e2e2e2;
+  box-shadow: 0 4px 9px rgba(0,0,0,0.05);
+  margin-bottom: 40px;
+}
+
+/* عناصر داخل البوكس */
+.field {
+  text-align: right;
+  margin-bottom: 18px;
+}
+
+.field label {
+  display: block;
+  font-size: 15px;
+  font-weight: bold;
+  color: #444;
+  margin-bottom: 6px;
+}
+
+/* صندوق النص */
+.value-box {
+  padding: 10px;
+  border-radius: 10px;
+  background: #f9f9f9;
+  border: 1px solid #ddd;
+  text-align: right;
+  color: #333;
+}
+
+/* إدخال الوجهة */
+.input-box {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-size: 15px;
+  outline: none;
+}
+
+/* زر التالي (السهم) */
+.next-arrow {
+  background: #1e7744;
+  color: white;
+  font-size: 24px;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.next-arrow:active {
+  transform: scale(0.92);
+  background: #166038;
+}

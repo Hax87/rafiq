@@ -1,0 +1,77 @@
+/* حاوية الصفحة */
+.container {
+  max-width: 400px;
+  margin: auto;
+  padding: 20px;
+  text-align: center;
+}
+
+/* زر الرجوع */
+.back-button {
+  background-color: #eee;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+/* العنوان */
+.title {
+  font-size: 22px;
+  margin-bottom: 20px;
+  color: #1e7744;
+}
+
+/* شبكة الاهتمامات */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 40px;
+}
+
+/* زر الاهتمام */
+.interest-btn {
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  background: white;
+  cursor: pointer;
+  transition: 0.2s;
+  font-size: 15px;
+  color: #000; /* اللون الافتراضي للنص */
+  outline: none; /* إزالة الخط الخارجي عند التركيز */
+}
+
+.interest-btn:hover {
+  background-color: #e0f0e5;
+  color: #000; /* يظل النص أسود عند hover */
+}
+
+/* الاهتمام المختار */
+.interest-btn.selected {
+  background-color: #17964e;
+  color: white;
+  border-color: #110309;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+/* إزالة أي لون أزرق افتراضي عند الضغط أو التركيز */
+.interest-btn:focus,
+.interest-btn:active {
+  color: inherit;
+  outline: none;
+}
+
+/* زر التالي */
+.next-btn {
+  background-color: #eee;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 22px;
+  color: #215e3b;
+}
