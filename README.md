@@ -1,18 +1,48 @@
-# React + Vite
+# 🚗 Rafiq | Ride Sharing App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+تطبيق "رفيق" هو تطبيق توصيل تشاركي مبني باستخدام React.js يهدف إلى تسهيل التنقل بين المستخدمين باستخدام خرائط Google لتحديد المواقع وإنشاء الرحلات.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 💡 فكرة المشروع
 
-## React Compiler
+تطبيق يتيح للمستخدم:
+- تحديد موقعه باستخدام Google Maps
+- إنشاء رحلة جديدة
+- تحديد نقطة الوصول
+- عرض المسار على الخريطة
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🎯 هدف المشروع
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-# rafiq
-# rafiq
+- تسهيل التنقل داخل المدينة
+- تقليل تكلفة المواصلات عبر المشاركة
+- تحسين تجربة المستخدم
+- استخدام الخرائط بشكل تفاعلي
+
+---
+
+## 👩‍💻 التقنيات المستخدمة
+
+- React.js
+- JavaScript (ES6)
+- CSS
+- Google Maps API
+
+---
+
+## 🗺️ أهم ميزة في المشروع
+
+دمج Google Maps داخل التطبيق لعرض:
+- موقع المستخدم الحالي
+- الوجهة
+- المسار بين النقاط
+
+---
+
+## ⚙️ طريقة التشغيل
+
+```bash
+npm install
+npm start
